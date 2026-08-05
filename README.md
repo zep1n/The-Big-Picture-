@@ -35,31 +35,34 @@ A prompt / agent-skill that does a four-layer global read on anything — a proj
 
 **作为 Agent Skill(Cursor / Claude / 自定义 agent):**
 
-把 `dajuguan/SKILL.md` 放进你的 skills 目录:
+把 `the-big-picture/SKILL.md` 放进你的 skills 目录:
 
 ```bash
 # Cursor
-~/.cursor/skills/dajuguan/SKILL.md
+~/.cursor/skills/the-big-picture/SKILL.md
 
 # Claude Code
-~/.claude/skills/dajuguan/SKILL.md
+~/.claude/skills/the-big-picture/SKILL.md
 
 # 任意 agent 的 skills 目录
-.trae/skills/dajuguan/SKILL.md
+.trae/skills/the-big-picture/SKILL.md
 ```
 
 **作为 Prompt:**
 
-直接把 `SKILL.md` 里 `## 正文` 的文本复制给任意大模型即可,无需安装。
+直接把 `SKILL.md` 全文复制给任意大模型即可,无需安装。
 
 触发词:大局观 / 整体怎么看 / 看不清全局 / 帮我升维 / 跳出来看看 / 抽丝剥茧 / 这事的格局是什么 / 到底卡在哪
 
 ## 目录
 
 ```
-dajuguan/
-├── SKILL.md        # 核心 skill:四层透视 + 基础提示词
-└── LICENSE
+The-Big-Picture-/
+├── SKILL.md          # 核心 skill:四层透视 + 基础提示词
+├── README.md         # 中文说明
+├── README_EN.md      # English
+├── LICENSE
+└── .gitignore
 ```
 
 ## 许可
