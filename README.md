@@ -2,7 +2,7 @@
 
 A prompt / agent-skill that does a four-layer global read on anything — a project, a pile of data, a codebase, a decision, a belief.
 
-[GitHub](https://github.com/zep1n/The-Big-Picture-) · MIT License
+[GitHub](https://github.com/zep1n/The-Big-Picture-) · [MITNC-1.0](LICENSE)
 
 一句话:把散信息压成**四层透视**。
 
@@ -67,7 +67,7 @@ The-Big-Picture-/
 
 ## 许可
 
-MIT,随便用,注明出处即可。
+本项目采用 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE)。第 2 条列明了 Anthropic 等被排除的主体。再分发时请保留版权声明、许可声明和第 2 条的限制。
 
 ## 说明
 

@@ -2,7 +2,7 @@
 
 A prompt / agent-skill that performs a four-layer global read on anything — a project, a pile of data, a codebase, a decision, a belief.
 
-[GitHub](https://github.com/zep1n/The-Big-Picture-) · MIT License
+[GitHub](https://github.com/zep1n/The-Big-Picture-) · [MITNC-1.0](LICENSE)
 
 In one line: compress scattered information into a **four-layer perspective**.
 
@@ -67,7 +67,7 @@ The-Big-Picture-/
 
 ## License
 
-MIT — use it freely, just keep the attribution.
+This project uses [MIT + NO CLAUDE (MITNC-1.0)](LICENSE). Section 2 excludes Anthropic and the other parties it defines. Keep the copyright notice, permission notice, and Section 2 restrictions when redistributing the work.
 
 ## Notes
 
